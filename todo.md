@@ -1,0 +1,27 @@
+# Calendar App Tasks
+
+- [x] **Build the month view and navigation**
+  - Acceptance criteria:
+    - I can see the current month with its days arranged in a calendar grid.
+    - Previous and Next move the displayed month backward and forward.
+    - Today returns the display to the current month.
+- [x] **Add day selection and a Today highlight**
+  - Acceptance criteria:
+    - Today's date is visually highlighted in the month grid.
+    - Clicking a date visibly marks it as selected.
+- [x] **Add event creation and deletion**
+  - Acceptance criteria:
+    - After selecting a date, I can add an event with a title and optional time.
+    - The event appears on its date in the calendar.
+    - I can delete an event and see it disappear.
+- [x] **Persist events across reloads**
+  - Acceptance criteria:
+    - After adding an event and reloading the page, the event still appears on its date.
+    - After deleting an event and reloading the page, it remains deleted.
+- [x] **Support mobile layouts and dark mode**
+  - Acceptance criteria:
+    - On a narrow mobile-sized screen, the calendar and event controls remain usable without horizontal page scrolling.
+    - In dark mode, text, controls, selected dates, and events remain readable.
+- [x] **Verify the finished app**
+  - Acceptance criteria:
+    - I can use the navigation, select dates, add and delete events, reload to check persistence, and use the app at a mobile-sized viewport and in dark mode without errors.

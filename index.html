@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Daymark Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Daymark Calendar home">
+          <span class="brand-mark" aria-hidden="true">d</span>
+          <span>daymark</span>
+        </a>
+        <button class="theme-toggle icon-button" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <span aria-hidden="true">◐</span>
+          <span class="theme-toggle-label">Dark mode</span>
+        </button>
+      </header>
+
+      <section class="calendar-layout" aria-label="Calendar">
+        <div class="calendar-panel">
+          <div class="calendar-heading">
+            <div>
+              <p class="eyebrow">YOUR CALENDAR</p>
+              <h1 id="month-title" aria-live="polite"></h1>
+            </div>
+            <nav class="month-controls" aria-label="Month navigation">
+              <button class="icon-button" id="previous-month" type="button" aria-label="Previous month">‹</button>
+              <button class="today-button" id="today-button" type="button">Today</button>
+              <button class="icon-button" id="next-month" type="button" aria-label="Next month">›</button>
+            </nav>
+          </div>
+
+          <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Month view">
+            <div class="weekday" role="columnheader">Mon</div>
+            <div class="weekday" role="columnheader">Tue</div>
+            <div class="weekday" role="columnheader">Wed</div>
+            <div class="weekday" role="columnheader">Thu</div>
+            <div class="weekday" role="columnheader">Fri</div>
+            <div class="weekday weekend" role="columnheader">Sat</div>
+            <div class="weekday weekend" role="columnheader">Sun</div>
+          </div>
+        </div>
+
+        <aside class="agenda-panel" aria-labelledby="selected-date">
+          <div class="agenda-heading">
+            <p class="eyebrow">DAY PLAN</p>
+            <h2 id="selected-date"></h2>
+          </div>
+
+          <form id="event-form" class="event-form">
+            <label for="event-title">Event title</label>
+            <input id="event-title" name="title" type="text" maxlength="80" placeholder="e.g. Coffee with Alex" required>
+            <label for="event-time">Time <span class="optional">(optional)</span></label>
+            <input id="event-time" name="time" type="time">
+            <button class="add-event-button" type="submit"><span aria-hidden="true">+</span> Add event</button>
+          </form>
+
+          <div class="agenda-divider"></div>
+          <div class="event-list-heading">
+            <h3>Events</h3>
+            <span class="event-count" id="event-count">0</span>
+          </div>
+          <ul class="event-list" id="event-list" aria-live="polite"></ul>
+          <p class="empty-state" id="empty-state">Nothing planned yet. Add an event to get started.</p>
+          <p class="storage-notice" id="storage-notice" role="status" hidden></p>
+        </aside>
+      </section>
+      <footer class="app-footer">A little space for what matters.</footer>
+    </main>
+  </body>
+</html>
